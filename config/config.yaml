@@ -1,0 +1,27 @@
+data:
+  train_path: "./data/Dry_Bean_Dataset_Dirty_train.csv"
+  val_path: "./data/Dry_Bean_Dataset_Dirty_val.csv"
+  test_path: "./data/Dry_Bean_Dataset_Dirty_test.csv"
+  label_correct:
+    "D3RMAS0N": "DERMASON"
+    "H0R0Z": "HOROZ"
+  missing_fill: median
+  outlier_sigma: 3
+
+# 模型超参数
+model:
+  lr:
+    max_iter: 1000
+    random_state: 42
+  rf:
+    n_estimators: 100
+    random_state: 42
+  xgb:
+    n_estimators: 150
+    learning_rate: 0.1
+    random_state: 42
+
+# 噪声实验配置
+noise:
+  noise_type: gaussian
+  std_list: [0.1, 0.3, 0.5]
